@@ -3,7 +3,7 @@
 
 package:
   name: r-huxtable
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c8a5ab1a6bcf1701953e1881907bf8194c9a64e4768fc5fc2972233b690752b0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
